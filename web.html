@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>موقعي الشخصي</title>
+  <style>
+    body {
+      font-family: Tahoma, sans-serif;
+      text-align: center;
+      background: #f7f7f7;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background: #0077b6;
+      color: white;
+      padding: 20px;
+      font-size: 24px;
+    }
+    section {
+      margin: 20px;
+      padding: 20px;
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 0 10px #aaa;
+    }
+    img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      margin: 15px 0;
+    }
+    .social-links a {
+      margin: 10px;
+      display: inline-block;
+      text-decoration: none;
+      color: white;
+      background: #0077b6;
+      padding: 10px 15px;
+      border-radius: 8px;
+      transition: 0.3s;
+    }
+    .social-links a:hover {
+      background: #005f8a;
+    }
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      max-width: 400px;
+      margin: auto;
+    }
+    input, textarea {
+      padding: 10px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+    button {
+      background: #0077b6;
+      color: white;
+      border: none;
+      padding: 10px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #005f8a;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    🌟 مرحبا بيكم في موقعي الشخصي 🌟
+  </header>
+
+  <section>
+    <h1>أنا: [محمد علي الطرابلسي]</h1>
+    <img src="https://via.placeholder.com/150" alt="صورتي">
+    <p>العمر: [13]</p>
+    <p>المدينة: [تونس]</p>
+    <p>الهوايات: [programmin and playin football]</p>
+
+    <div class="social-links">
+      <h3>📌 تواصل معايا:</h3>
+      <a href="https://www.facebook.com/[Mohamed ali trabelsi]" target="_blank">Facebook</a>
+      <a href="https://www.instagram.com/[Mohamed ali trabelsi]" target="_blank">Instagram</a>
+      <a href="https://www.tiktok.com/@[DALI-FF80]" target="_blank">TikTok</a>
+    </div>
+  </section>
+
+  <section>
+    <h2>📩 راسلني</h2>
+    <form action="tmohamedali12345@gmail.com" method="post" enctype="text/plain">
+      <input type="text" name="name" placeholder="اسمك" required>
+      <input type="email" name="email" placeholder="بريدك الإلكتروني" required>
+      <textarea name="message" rows="5" placeholder="اكتب رسالتك هنا..." required></textarea>
+      <button type="submit">إرسال</button>
+    </form>
+  </section>
+</body>
+</html>
